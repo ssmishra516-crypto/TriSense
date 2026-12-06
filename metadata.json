@@ -1,0 +1,6 @@
+{
+  "name": "TriSense AI",
+  "description": "Multimodal Creator & AI Studio tool for analyzing emotions across face, voice, text, and video timelines with fusion scoring, mismatch alerts, and practical report exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

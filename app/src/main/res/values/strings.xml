@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">TriSense AI</string>
+    <string name="studio_badge">CREATOR &amp; AI STUDIO • NON-CLINICAL</string>
+    <string name="studio_tagline">Multimodal Emotion Intelligence Studio</string>
+
+    <!-- Core Tabs -->
+    <string name="tab_live_title">Live Tri-Sense Scan</string>
+    <string name="tab_live_desc">Know emotions via face, voice &amp; text</string>
+    <string name="tab_video_title">Video Analyzer Lab</string>
+    <string name="tab_video_desc">Know emotions by video &amp; audio</string>
+
+    <!-- Live Scan Inputs -->
+    <string name="input_face_title">Face Scan</string>
+    <string name="input_face_desc">Detect mood from facial expressions</string>
+    <string name="input_voice_title">Voice Pulse</string>
+    <string name="input_voice_desc">Spot emotions from vocal tone</string>
+    <string name="input_text_title">Thought Box</string>
+    <string name="input_text_desc">Read feelings behind typed words</string>
+
+    <!-- Actions -->
+    <string name="action_analyze_fuse_title">Analyze &amp; Fuse</string>
+    <string name="action_analyze_fuse_desc">Combine all inputs into one result</string>
+    <string name="action_capture_photo">Capture Photo</string>
+    <string name="action_upload_photo">Upload Photo</string>
+    <string name="action_demo_face">Demo Sample</string>
+    <string name="action_record_voice">Record 5s Voice</string>
+    <string name="action_stop_recording">Stop Recording</string>
+    <string name="action_upload_audio">Upload Audio</string>
+    <string name="action_demo_voice">Demo Voice</string>
+    <string name="action_try_full_demo">Try Full Tri-Sense Demo</string>
+    <string name="action_try_full_demo_desc">Load sample face, voice &amp; text to preview fusion</string>
+
+    <!-- Video Lab -->
+    <string name="video_upload_title">Upload Video Clip</string>
+    <string name="video_upload_desc">Load a pre-recorded video with audio track</string>
+    <string name="video_analyze_title">Analyze Video Timeline</string>
+    <string name="video_analyze_desc">Scan visual expressions &amp; audio tone across time</string>
+    <string name="video_timeline_title">Timestamp Emotion Timeline</string>
+    <string name="video_timeline_desc">See how emotions shift at specific timestamps</string>
+    <string name="video_demo_title">Try Demo Video Clip</string>
+    <string name="video_demo_desc">Test timeline analysis without uploading a file</string>
+
+    <!-- Result Modules -->
+    <string name="result_fusion_title">Tri-Modal Fusion Score</string>
+    <string name="result_fusion_desc">Combined mood, dominant emotion &amp; confidence</string>
+    <string name="result_breakdown_title">Emotion Breakdown Chart</string>
+    <string name="result_breakdown_desc">Detected emotion intensities across active signals</string>
+    <string name="result_masked_title">Masked Emotion Alert</string>
+    <string name="result_masked_desc">Catch mixed face &amp; voice signals</string>
+    <string name="result_action_title">Smart Action Card</string>
+    <string name="result_action_desc">Get a quick reset for current mood</string>
+    <string name="result_export_title">Save Practical Report</string>
+    <string name="result_export_desc">Export summary card for practicals</string>
+</resources>
